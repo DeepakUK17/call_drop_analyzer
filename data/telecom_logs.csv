@@ -1,0 +1,14 @@
+Region,Tower_ID,Date,Call_Drops,Signal_Strength,Congestion_Level,Handoff_Failure,Notes
+Hyderabad,T123,2025-09-01,56,-95 dBm,High,12%,Heavy user load
+Delhi,T456,2025-09-01,34,-88 dBm,Medium,8%,Poor weather
+Mumbai,T789,2025-09-01,22,-75 dBm,Low,2%,Normal operation
+Hyderabad,T123,2025-09-02,72,-97 dBm,High,15%,Peak hour traffic
+Region,Tower_ID,Date,Call_Drops,Signal_Strength,Congestion_Level,Handoff_Failure,Notes
+Hyderabad,T123,2025-09-01,56,-95,High,12,Heavy user load
+Delhi,T456,2025-09-01,34,-88,Medium,8,Poor weather
+Mumbai,T789,2025-09-01,22,-75,Low,2,Normal operation
+Hyderabad,T123,2025-09-02,72,-97,High,15,Peak hour traffic
+Hyderabad,T124,2025-09-02,45,-92,Medium,10,New cell site deployment
+Delhi,T456,2025-09-02,41,-90,High,11,Interference from new building
+Mumbai,T790,2025-09-02,18,-72,Low,3,System upgrade successful
+Hyderabad,T123,2025-09-03,81,-98,Critical,18,Infrastructure fault

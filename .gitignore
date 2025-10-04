@@ -1,0 +1,16 @@
+venv/
+.venv/
+
+# Hugging Face model cache
+hf_cache/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and OS-specific files
+.vscode/
+.idea/
+.DS_Store
